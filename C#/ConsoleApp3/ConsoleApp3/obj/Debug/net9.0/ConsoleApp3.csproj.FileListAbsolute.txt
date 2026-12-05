@@ -13,3 +13,18 @@ C:\Users\asp\Desktop\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\obj\Debug\net9.0\ref
 C:\Users\asp\Desktop\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.pdb
 C:\Users\asp\Desktop\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.genruntimeconfig.cache
 C:\Users\asp\Desktop\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\obj\Debug\net9.0\ref\ConsoleApp3.dll
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.AssemblyInfoInputs.cache
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.AssemblyInfo.cs
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.csproj.CoreCompileInputs.cache
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.sourcelink.json
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.dll
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\obj\Debug\net9.0\refint\ConsoleApp3.dll
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.pdb
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\bin\Debug\net9.0\ConsoleApp3.exe
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\bin\Debug\net9.0\ConsoleApp3.deps.json
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\bin\Debug\net9.0\ConsoleApp3.runtimeconfig.json
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\bin\Debug\net9.0\ConsoleApp3.dll
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\bin\Debug\net9.0\ConsoleApp3.pdb
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.genruntimeconfig.cache
+C:\Users\asp\Documents\Muhammad Fahad\HDSE-I-WORK\C#\ConsoleApp3\ConsoleApp3\obj\Debug\net9.0\ref\ConsoleApp3.dll
