@@ -20,16 +20,24 @@ namespace WebApplication1.Controllers
 
         public IActionResult Privacy()
         {
+            ViewData["Email"] = "email@gmail.com";
+            ViewData["Password"] = "123";
             return View();
         }
 
         public IActionResult About()
         {
+
+            ViewBag.Name = "Ali";
+            ViewBag.Age = 25;
             return View();
+
+
         }
 
         public IActionResult Contact()
         {
+            TempData["Message"] = "Data saved successfully";
             return View();
         }
 
