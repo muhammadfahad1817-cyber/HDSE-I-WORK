@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - WebApplication</title>
+
+    <link rel="stylesheet"
+          href="~/css/site.css"
+          asp-append-version="true" />
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="main-navbar">
+
+        <div class="nav-container">
+
+            <a class="nav-brand"
+               asp-controller="Home"
+               asp-action="Index">
+                WebApplication
+            </a>
+
+            <div class="nav-links">
+
+                <a asp-controller="Home"
+                   asp-action="Index">
+                    Home
+                </a>
+
+                <a asp-controller="Home"
+                   asp-action="Contact">
+                    Contact
+                </a>
+
+                <a asp-controller="Home"
+                   asp-action="Privacy">
+                    Privacy
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- PAGE CONTENT -->
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="main-footer">
+        <p>&copy; 2026 WebApplication. All rights reserved.</p>
+    </footer>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+
+</html>

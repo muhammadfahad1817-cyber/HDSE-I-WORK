@@ -1,0 +1,55 @@
+﻿@{
+    ViewData["Title"] = "Form Result";
+}
+
+<div class="contact-page">
+
+    <div class="contact-container">
+
+        <div class="contact-heading">
+
+            <span class="form-tag">SUBMISSION COMPLETE</span>
+
+            <h1>Thank You!</h1>
+
+            <p>Your information has been submitted successfully.</p>
+
+        </div>
+
+        <div class="result-details">
+
+            <p><strong>Name:</strong> @ViewBag.Name</p>
+
+            <p><strong>Email:</strong> @ViewBag.Email</p>
+
+            <p><strong>Contact Number:</strong> @ViewBag.Contact</p>
+
+            <p><strong>Address:</strong> @ViewBag.Address</p>
+
+            <p><strong>House Number:</strong> @ViewBag.HouseNumber</p>
+
+            <p><strong>CNIC:</strong> @ViewBag.CNIC</p>
+
+            <p><strong>Message:</strong> @ViewBag.Message</p>
+
+        </div>
+
+        <div style="text-align:center; margin-top:30px;">
+
+            <a asp-controller="Home"
+               asp-action="Contact"
+               style="background:#1d4ed8;
+                      color:white;
+                      padding:13px 25px;
+                      border-radius:8px;
+                      text-decoration:none;">
+
+                Back to Contact Form
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
