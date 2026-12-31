@@ -1,0 +1,185 @@
+﻿@model WebApplication2.Models.CalculatorModel
+
+@{
+    ViewData["Title"] = ViewBag.Title;
+}
+
+<div class="calculator-page">
+
+    <div class="calculator-card">
+
+        <div class="calculator-heading">
+            <span class="calculator-icon">✦</span>
+            <h2>Smart Calculator</h2>
+            <p>Simple calculations, made easy.</p>
+        </div>
+
+        <form asp-controller="Calculator"
+              asp-action="Index"
+              method="post">
+
+            @Html.AntiForgeryToken()
+
+            <div class="calculator-display">
+
+                <div class="display-label">YOUR CALCULATION</div>
+
+                <div class="display-inputs">
+                    @if (Model.Number1.HasValue)
+
+                    {
+                        @Model.Number1
+                    }
+
+                    else
+
+                    {
+                        <span>0</span>
+                    }
+
+                    <span class="display-operator">
+                        @Model.Operation
+                    </span>
+
+                    @if (Model.Number2.HasValue)
+
+                    {
+                        @Model.Number2
+                    }
+
+                    else
+
+                    {
+                        <span>0</span>
+                    }
+                </div>
+
+                <div class="display-divider"></div>
+
+                <div class="display-label">RESULT</div>
+
+                <div class="display-result">
+                    @if (Model.Result.HasValue)
+
+                    {
+                        @Model.Result
+                    }
+
+                    else
+
+                    {
+                        <span>0</span>
+                    }
+                </div>
+
+            </div>
+
+            <div class="input-section">
+
+                <label asp-for="Number1">First Number</label>
+                <input asp-for="Number1"
+                       type="number"
+                       step="any"
+                       placeholder="Enter first number"
+                       class="calculator-input" />
+
+                <span asp-validation-for="Number1"
+                      class="error-text"></span>
+
+                <label asp-for="Number2">Second Number</label>
+                <input asp-for="Number2"
+                       type="number"
+                       step="any"
+                       placeholder="Enter second number"
+                       class="calculator-input" />
+
+                <span asp-validation-for="Number2"
+                      class="error-text"></span>
+
+            </div>
+
+            <label class="operation-label">Select Operation</label>
+
+            <div class="operation-buttons">
+
+                <button type="submit" name="Operation"
+                        value="+" class="operation-btn">
+                    +
+                </button>
+
+                <button type="submit" name="Operation"
+                        value="-" class="operation-btn">
+                    −
+                </button>
+
+                <button type="submit" name="Operation"
+                        value="*" class="operation-btn">
+                    ×
+                </button>
+
+                <button type="submit" name="Operation"
+                        value="/" class="operation-btn">
+                    ÷
+                </button>
+
+            </div>
+
+
+            <div class="math-functions">
+
+                <label>Advanced Math Functions</label>
+
+                <select asp-for="MathFunction"
+                        class="calculator-input">
+
+                    <option value="None">Select Function</option>
+                    <option value="Square">Square (x²)</option>
+                    <option value="SquareRoot">Square Root (√x)</option>
+                    <option value="Absolute">Absolute Value</option>
+                    <option value="Round">Round</option>
+                    <option value="Ceiling">Ceiling</option>
+                    <option value="Floor">Floor</option>
+
+                </select>
+
+                <button type="submit" class="calculate-btn">
+                    Apply Math Function
+                </button>
+
+            </div>
+
+            @if (Model.MathResult.HasValue)
+            {
+                <div class="display-result">
+                    Advanced Result: @Model.MathResult
+                </div>
+            }
+
+            @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+            {
+                <div class="error-message">
+                    @Model.ErrorMessage
+                </div>
+            }
+
+            <div class="action-buttons">
+                <button type="submit" class="calculate-btn">
+                    Calculate Result
+                </button>
+
+                <a asp-controller="Calculator"
+                   asp-action="Index"
+                   class="clear-btn">
+                    Clear
+                </a>
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
